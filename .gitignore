@@ -1,0 +1,4 @@
+.terraform
+test__*
+*.xxx
+*.zip
